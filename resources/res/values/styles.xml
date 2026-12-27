@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DialogWindowTheme" parent="">
+        <item name="android:windowClipToOutline">false</item>
+    </style>
+    <style name="Theme.Tiramisu" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#ff111119</item>
+        <item name="android:statusBarColor">#ff111119</item>
+        <item name="android:navigationBarColor">#ff111119</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowSplashScreenBackground">#ff111119</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
+</resources>

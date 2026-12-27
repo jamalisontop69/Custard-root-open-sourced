@@ -1,0 +1,44 @@
+{
+  "name": "q2_52371960023100150",
+  "status": "PATCHED",
+  "description": "Quest 2 build 52371960023100150, kernel 4.19.325-cip132-st16-g78e749c3966f. legacy is patched on this kernel: esp_input() carries the skb_has_shared_frag guard, so the fugu chain cannot complete. Kernel deltas and carrier are kept as a worked reference only. Quest 2 latest is routed through the bundled Quest 2 root payload instead.",
+  "device": {
+    "build_incremental": "52371960023100150",
+    "vermagic": "4.19.325-cip132-st16-g78e749c3966f"
+  },
+  "crypto": {
+    "sa_spi": "0xdeadbe10",
+    "writer_spi": "0xdeadbe11",
+    "keymat_base": "0x41"
+  },
+  "kernel": {
+    "anchor_symbol": "__platform_driver_register",
+    "enforcing_off": 1,
+    "cred_off": "0x7e8",
+    "cred_security_off": "0x78",
+    "merged": true,
+    "delta_selinux_from_anchor": "0x162f1c0",
+    "delta_findvpid_from_anchor": "0xff95c198",
+    "delta_pidtask_from_anchor": "0xff95c3f8",
+    "delta_ssuse_from_anchor": "0xffd1f9f4",
+    "note": "reference only: target is PATCHED and the loader never launches it"
+  },
+  "carrier": {
+    "device_path": "/vendor/lib/modules/llcc_perfmon.ko",
+    "local_ko": "q2_52371960023100150/llcc_perfmon.ko",
+    "anchor_reloc_off": "0x14",
+    "note": "blocklisted module present in vendor/lib/modules; reference only for this PATCHED target"
+  },
+  "cfg": {
+    "device_path": "/vendor/etc/init.insmod.cfg",
+    "local_cfg": "q2_52371960023100150/init.insmod.cfg",
+    "inject_off": "0x21",
+    "inject_len": 54,
+    "shell_poison_under_enforcing": true
+  },
+  "services": {
+    "tracking": "trackingservice",
+    "insmod_sh": "insmod_sh"
+  },
+  "property_socket": "/dev/socket/property_service"
+}
